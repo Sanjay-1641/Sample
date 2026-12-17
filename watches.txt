@@ -292,7 +292,7 @@ footer {
 <div class="card">
 <img src="https://images.unsplash.com/photo-1506193095-80bc749473f2?w=500" alt="Royal Premium Watch">
 <h3>Royal Premium Watch</h3>
-<p class="price">₹10,00,000</p>
+<p class="price">₹13,00,000</p>
 <button onclick="addCart('Royal Premium Watch',1000000)">Add to Cart</button>
 </div>
 
