@@ -269,6 +269,21 @@ footer {
 </div>
 
 
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500"
+         alt="Rolex Submariner">
+
+    <h3>Rolex Submariner</h3>
+
+    <p class="price">₹11,04,000</p>
+
+    <button onclick="addCart('Rolex Submariner', 1104000)">
+        Add to Cart
+    </button>
+</div>
+
+
+
 
 
 
