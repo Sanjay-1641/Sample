@@ -268,12 +268,7 @@ footer {
 <button onclick="addCart('Elite Silver Watch',400000)">Add to Cart</button>
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1548171915-e79a380a2a4b?w=500" alt="Platinum Watch">
-<h3>Platinum Watch</h3>
-<p class="price">₹5,00,000</p>
-<button onclick="addCart('Platinum Watch',500000)">Add to Cart</button>
-</div>
+
 
 <div class="card">
 <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Executive Watch">
