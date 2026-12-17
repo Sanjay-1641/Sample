@@ -270,12 +270,7 @@ footer {
 
 
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500" alt="Executive Watch">
-<h3>Executive Watch</h3>
-<p class="price">₹6,50,000</p>
-<button onclick="addCart('Executive Watch',650000)">Add to Cart</button>
-</div>
+
 
 <div class="card">
 <img src="https://images.unsplash.com/photo-1506193095-80bc749473f2?w=500" alt="Royal Premium Watch">
